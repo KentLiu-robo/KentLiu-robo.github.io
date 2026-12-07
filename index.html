@@ -1,284 +1,424 @@
-<!DOCTYPE HTML>
+<!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
-    <title>Taowen Liu</title>
-    <meta name="author" content="Taowen Liu">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <link rel="shortcut icon" href="images/favicon/favicon.ico" type="image/x-icon">
-    <link rel="stylesheet" type="text/css" href="stylesheet.css">
-  </head>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Taowen Liu</title>
+  <meta name="author" content="Taowen Liu">
+  <meta name="description" content="Taowen Liu — MSc Robotics student at NUS working on embodied AI, vision-language navigation and real-robot deployment on quadrupeds and humanoids.">
+  <meta name="theme-color" content="#0a0d12">
+  <meta property="og:title" content="Taowen Liu · Embodied AI & Robot Navigation">
+  <meta property="og:description" content="Zero-shot goal navigation, life-long object search and agentic VLM systems on real robots.">
+  <meta property="og:image" content="assets/img/anchorpoint_demo_poster.jpg">
+  <link rel="icon" href="assets/img/favicon/favicon.ico">
+  <link rel="apple-touch-icon" href="assets/img/favicon/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="scroll-progress" aria-hidden="true"></div>
 
-  <body>
-    <table style="width:100%;max-width:860px;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
-      <tr>
-        <td style="padding:0px">
-          <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
-            <tr>
-              <td style="padding:2.5%;width:66%;vertical-align:middle">
-                <p class="name" style="text-align:center;">Taowen Liu</p>
-                <nav class="site-nav" aria-label="Section navigation">
-                  <a href="#education">Education</a>
-                  <a href="#research">Research</a>
-                  <a href="#projects">Projects</a>
-                  <a href="#internship">Internship</a>
-                  <a href="#honors">Honors</a>
-                  <a href="#skills">Skills</a>
-                </nav>
-                <p>
-                  I am an undergraduate student in Automation at <a href="https://www.hitsz.edu.cn/" target="_blank" rel="noopener">Harbin Institute of Technology, Shenzhen</a>,
-                  and will join the <a href="https://cde.nus.edu.sg/" target="_blank" rel="noopener">National University of Singapore</a> as an MSc Robotics student in Fall 2026.
-                  I plan to deepen my training in robot perception, control, planning, and autonomous systems at NUS.
-                </p>
-                <p>
-                  My research interests center on robotics and embodied intelligence, especially systems that connect perception, learning, control, and
-                  real-world interaction. I have worked on motion compensation for Stewart platforms with AprilTag-based pose feedback, intelligent driving
-                  monitoring systems, embedded control for smart vehicles, and EEG-based therapeutic efficacy prognostication.
-                </p>
-                <p style="text-align:center">
-                  <a href="mailto:h98798149@gmail.com">Email</a> &nbsp;/&nbsp;
-                  <a href="data/Taowen-Liu-CV.pdf" target="_blank" rel="noopener">CV, updated May 2026</a> &nbsp;/&nbsp;
-                  <a href="https://github.com/KentLiu-robo/" target="_blank" rel="noopener">GitHub</a>
-                </p>
-              </td>
-              <td style="padding:2.5%;width:34%;max-width:34%;vertical-align:middle">
-                <a href="images/profile.jpg">
-                  <img class="profile-photo" alt="Taowen Liu profile photo" src="images/profile.jpg">
-                </a>
-              </td>
-            </tr>
-          </tbody></table>
+  <!-- ============ NAV ============ -->
+  <header class="topbar">
+    <a class="brand" href="#top" aria-label="Back to top"><span class="brand-dot"></span>taowen<span class="dim">.liu</span></a>
+    <nav class="nav" aria-label="Sections">
+      <a href="#publications">Publications</a>
+      <a href="#projects">Projects</a>
+      <a href="#education">Education</a>
+      <a href="#skills">Skills</a>
+    </nav>
+    <button class="kbd-btn" type="button" data-open-palette aria-label="Open quick navigation">
+      <span>Jump to</span><kbd>/</kbd>
+    </button>
+  </header>
 
-          <table class="section-table"><tbody>
-            <tr>
-              <td class="section-cell">
-                <h2 id="education">Education</h2>
-              </td>
-            </tr>
-          </tbody></table>
-          <table class="education-table"><tbody>
-            <tr>
-              <td class="school-logo-cell">
-                <img class="school-logo school-logo-wide" alt="National University of Singapore logo" src="images/nus-logo.png">
-              </td>
-              <td class="education-detail-cell">
-                <div class="entry-title"><a href="https://cde.nus.edu.sg/" target="_blank" rel="noopener">National University of Singapore</a></div>
-                <div class="entry-meta">MSc in Robotics, Fall 2026</div>
-                <p>
-                  Incoming master's student in Robotics.
-                </p>
-              </td>
-            </tr>
-            <tr>
-              <td class="school-logo-cell">
-                <img class="school-logo" alt="Harbin Institute of Technology, Shenzhen logo" src="images/hitsz-logo.png">
-              </td>
-              <td class="education-detail-cell">
-                <div class="entry-title"><a href="https://www.hitsz.edu.cn/" target="_blank" rel="noopener">Harbin Institute of Technology, Shenzhen</a></div>
-                <div class="entry-meta">B.Eng. in Automation, Aug. 2022 - Jun. 2026</div>
-                <p>
-                  Average mark: 90.9/100. Weighted GPA: 3.703/4.0, ranked 36/264.
-                </p>
-                <p>
-                  English: IELTS 7.5 (Listening 8.5, Reading 8.5, Writing 7, Speaking 6.5); CET-6 621.
-                </p>
-              </td>
-            </tr>
-          </tbody></table>
+  <main id="top">
+    <!-- ============ HERO ============ -->
+    <section class="hero" aria-label="Introduction">
+      <canvas id="scan" aria-hidden="true"></canvas>
+      <div class="hero-inner">
+        <div class="hero-text">
+          <p class="eyebrow mono"><span class="pulse"></span>MARMot Lab · National University of Singapore</p>
+          <h1>Taowen Liu</h1>
+          <p class="tagline">I build robots that <span class="type mono" data-words="find things they have never seen.|remember where they saw them.|check before they commit.|work on real hardware, not just in sim."></span></p>
+          <p class="bio">
+            I'm an MSc Robotics student at the <a href="https://cde.nus.edu.sg/" target="_blank" rel="noopener">National University of Singapore</a>
+            (B.Eng. Automation, <a href="https://www.hitsz.edu.cn/" target="_blank" rel="noopener">HIT Shenzhen</a>).
+            My research is in <strong>embodied AI</strong> and <strong>vision-language navigation</strong>: zero-shot goal navigation,
+            life-long scene memory and VLM agents that verify what they see. I take these systems from simulation to
+            <strong>Unitree Go2</strong> quadrupeds and <strong>G1</strong> humanoids.
+          </p>
+          <div class="hero-links">
+            <a class="btn primary" href="mailto:h98798149@gmail.com">Email</a>
+            <a class="btn" href="https://github.com/KentLiu-robo/" target="_blank" rel="noopener">GitHub</a>
+            <span class="btn disabled" title="CV is being updated">CV · updating</span>
+          </div>
+          <div class="affil">
+            <a class="affil-item" href="https://www.hitsz.edu.cn/" target="_blank" rel="noopener">
+              <span class="affil-logo"><img src="assets/img/logos/hitsz-logo.png" alt="Harbin Institute of Technology, Shenzhen"></span>
+              <span class="affil-text"><b>HIT Shenzhen</b><small class="mono">B.Eng. Automation · 2022–2026</small></span>
+            </a>
+            <span class="affil-arrow mono" aria-hidden="true">→</span>
+            <a class="affil-item" href="https://cde.nus.edu.sg/" target="_blank" rel="noopener">
+              <span class="affil-logo wide"><img src="assets/img/logos/nus-logo.png" alt="National University of Singapore"></span>
+              <span class="affil-text"><b>NUS</b><small class="mono">MSc Robotics · 2026–</small></span>
+            </a>
+          </div>
+        </div>
+        <figure class="hero-photo tilt">
+          <img src="assets/img/profile.jpg" alt="Portrait of Taowen Liu" width="720" height="900">
+        </figure>
+      </div>
+      <a class="scroll-hint mono" href="#publications">scroll ↓</a>
+    </section>
 
-          <table class="section-table"><tbody>
-            <tr>
-              <td class="section-cell">
-                <h2 id="research">Research</h2>
-              </td>
-            </tr>
-          </tbody></table>
-          <table class="item-table"><tbody>
-            <tr>
-              <td class="thumb-cell figure-thumb-cell">
-                <a href="images/dual-branch-lstm-attention.png">
-                  <img class="research-figure research-thumb" alt="Dual-branch LSTM-Attention prediction model" src="images/dual-branch-lstm-attention.png">
-                </a>
-              </td>
-              <td class="detail-cell">
-                <span class="papertitle">Prognostication of Therapeutic Efficacy in Epilepsy Based on Responsive Neurostimulation</span>
-                <br>
-                Undergraduate Thesis, Harbin Institute of Technology, Shenzhen
-                <br>
-                Advisor: Assoc. Prof. Di Wu, Aug. 2025 - Jun. 2026
-                <p>
-                  Developed a dual-branch LSTM-Attention model integrating raw and differential EEG features to capture signal amplitude and temporal trends.
-                  Designed a time-frequency feature extraction and week-level temporal aggregation pipeline for neural signal modeling.
-                </p>
-                <p>
-                  Proposed a patient-level labeling strategy using longitudinal seizure burden variables, and performed interpretable analysis with feature
-                  importance and attention visualization to identify clinically relevant biomarkers and temporal windows.
-                </p>
-              </td>
-            </tr>
+    <!-- ============ PUBLICATIONS ============ -->
+    <section id="publications" class="section">
+      <div class="section-head reveal">
+        <span class="section-index mono">01</span>
+        <h2>Publications</h2>
+        <p class="section-note">Hover a card to preview the demo. Click it for the full story.</p>
+      </div>
 
-            <tr>
-              <td class="thumb-cell figure-thumb-cell">
-                <a href="images/gough-stewart-platform.gif">
-                  <img class="research-figure research-thumb" alt="Gough-Stewart platform animation" src="images/gough-stewart-platform.gif">
-                </a>
-              </td>
-              <td class="detail-cell">
-                <span class="papertitle">Motion Compensation of Stewart Platform Based on AprilTag</span>
-                <br>
-                Research Intern, Harbin Institute of Technology, Shenzhen
-                <br>
-                Advisor: Dr. Peng Xu, Aug. 2024 - Jun. 2025
-                <p>
-                  Assisted in designing a custom six-degree-of-freedom parallel Stewart platform based on the Gough-Stewart mechanism.
-                  Proposed AprilTag-based monitoring of the camera pose relative to fixed tags, feeding pose data back to the motion compensation control module.
-                </p>
-              </td>
-            </tr>
-          </tbody></table>
+      <article class="card pub reveal" data-route="anchorpoint" tabindex="0" role="link" aria-label="AnchorPoint: open details">
+        <div class="card-media">
+          <video muted loop playsinline preload="none" poster="assets/img/anchorpoint_demo_poster.jpg" data-src="assets/video/anchorpoint_demo_loop.mp4"></video>
+          <span class="media-badge mono">▶ hover to play</span>
+        </div>
+        <div class="card-body">
+          <div class="badges">
+            <span class="badge venue">CVPR 2027</span>
+            <span class="badge status">Under review</span>
+            
+          </div>
+          <h3>AnchorPoint: Approach, Verify, and Commit for Zero-Shot Goal Navigation</h3>
+          <p class="authors"><b>Taowen Liu</b> (first author) · full author list withheld during review</p>
+          <p class="summary">Approach a candidate, verify it with a VLM, commit only when sure. One zero-shot loop for object, image and text goals, from simulation to a real Go2.</p>
+          <ul class="tags mono"><li>Zero-shot VLN</li><li>Unitree Go2</li></ul>
+          <div class="card-actions">
+            <button class="link-btn" type="button" data-lightbox="assets/video/anchorpoint_demo.mp4" data-poster="assets/img/anchorpoint_demo_poster.jpg">Watch demo</button>
+            <span class="link-btn ghost">Paper · coming soon</span>
+            <span class="more mono">details →</span>
+          </div>
+        </div>
+      </article>
 
-          <table class="section-table"><tbody>
-            <tr>
-              <td class="section-cell">
-                <h2 id="projects">Projects</h2>
-              </td>
-            </tr>
-          </tbody></table>
-          <table class="item-table"><tbody>
-            <tr>
-              <td class="thumb-cell figure-thumb-cell">
-                <a href="images/lane-detection.gif">
-                  <img class="research-figure research-thumb" alt="Lane detection animation" src="images/lane-detection.gif">
-                </a>
-              </td>
-              <td class="detail-cell">
-                <span class="papertitle">Intelligent Safe Driving Monitoring System</span>
-                <br>
-                Harbin Institute of Technology, Shenzhen; Advisor: Prof. Jinxing Li, Sep. 2025 - May 2026
-                <p>
-                  Developed lane detection and lane departure warning based on the UFLD model. Built a Driver Monitoring System using YOLOv8 to detect fatigue
-                  and distracted driving behaviors.
-                </p>
-                <p>
-                  Deployed deep learning models on Android devices via OpenBot for real-time edge inference, and designed a web/mobile monitoring interface
-                  integrated with the Amap API for vehicle location and weather visualization.
-                </p>
-              </td>
-            </tr>
+      <article class="card pub reveal" data-route="cgfm-nav" tabindex="0" role="link" aria-label="CGFM-Nav: open details">
+        <div class="card-media">
+          <video muted loop playsinline preload="none" poster="assets/img/cgfm_g1_demo_poster.jpg" data-src="assets/video/cgfm_g1_demo_loop.mp4"></video>
+          <span class="media-badge mono">▶ hover to play</span>
+        </div>
+        <div class="card-body">
+          <div class="badges">
+            <span class="badge venue">RSS 2027</span>
+            <span class="badge status">Under review</span>
+            
+          </div>
+          <h3>CGFM-Nav: Cognitive Graph-Field Memory for Semantic-Guided Lifelong Multimodal Embodied Navigation</h3>
+          <p class="authors"><b>Taowen Liu</b> (first author) · full author list withheld during review</p>
+          <p class="summary">A graph-field memory that lets legged robots find a sequence of goals and recall what they have already seen. Runs on a G1 humanoid and a Go2 quadruped.</p>
+          <ul class="tags mono"><li>Lifelong VLN</li><li>Unitree G1</li><li>Unitree Go2</li></ul>
+          <div class="card-actions">
+            <button class="link-btn" type="button" data-lightbox="assets/video/cgfm_g1_demo.mp4" data-poster="assets/img/cgfm_g1_demo_poster.jpg">Watch G1 demo</button>
+            <button class="link-btn" type="button" data-lightbox="assets/video/cgfm_go2_demo.mp4" data-poster="assets/img/cgfm_go2_demo_poster.jpg">Watch Go2 demo</button>
+            <span class="more mono">details →</span>
+          </div>
+        </div>
+      </article>
+    </section>
 
-            <tr>
-              <td class="thumb-cell">
-                <a href="data/RaceCar.pdf">
-                  <img class="research-figure research-thumb" alt="Intelligent car race award certificate" src="images/racecar-certificate.png">
-                </a>
-              </td>
-              <td class="detail-cell">
-                <span class="papertitle">Dual-CCD Line-Following Smart Car</span>
-                <br>
-                Harbin Institute of Technology, Shenzhen; Advisor: Prof. Yaming Ge, Oct. 2023 - Jul. 2024
-                <p>
-                  Developed a dual-CCD line-following smart car based on the STC32 microcontroller. Implemented path prediction and error feedback control
-                  using dual CCD sensors for complex track recognition.
-                </p>
-                <p>
-                  Designed a PID-based feedback controller for stable trajectory tracking, and independently designed the main control PCB and motor driver board.
-                </p>
-              </td>
-            </tr>
-          </tbody></table>
+    <!-- ============ PROJECTS ============ -->
+    <section id="projects" class="section">
+      <div class="section-head reveal">
+        <span class="section-index mono">02</span>
+        <h2>Projects</h2>
+        <p class="section-note">Click a project to open it.</p>
+      </div>
 
-          <table class="section-table"><tbody>
-            <tr>
-              <td class="section-cell">
-                <h2 id="internship">Internship</h2>
-              </td>
-            </tr>
-          </tbody></table>
-          <table class="item-table"><tbody>
-            <tr>
-              <td class="thumb-cell">
-                <img class="research-figure company-logo" alt="Yiwei Microelectronics logo" src="images/yiwei-logo.svg">
-              </td>
-              <td class="detail-cell">
-                <span class="papertitle">Auto-Tuning System for Battery Configuration</span>
-                <br>
-                Shenzhen Yiwei Microelectronics Technology Co., Ltd.; Advisor: Dong Li, CTO, Jan. 2025 - May 2025
-                <p>
-                  Developed software modules for an Auto-Tuning System used in battery parameter configuration. Designed auto-tuning algorithms based on
-                  negative feedback and open-loop correction for curve smoothing and parameter calibration.
-                </p>
-                <p>
-                  Ensured compliance with U1/U2 testing standards set by battery manufacturers and deployed the algorithms within the company's ATS platform.
-                </p>
-              </td>
-            </tr>
+      <article class="card project feature reveal" data-route="melon-bench" tabindex="0" role="link" aria-label="MELON-Bench: open details">
+        <div class="card-media">
+          <video muted loop playsinline preload="none" poster="assets/img/melon_g1_grasp_demo_poster.jpg" data-src="assets/video/melon_g1_grasp_demo_loop.mp4"></video>
+          <span class="media-badge mono">▶ hover to play</span>
+        </div>
+        <div class="card-body">
+          <div class="badges"><span class="badge venue">Benchmark + Agent</span><span class="badge status">2026</span></div>
+          <h3>MELON-Bench &amp; Melon-Agent</h3>
+          <p class="subtitle">Multimodal Lifelong Navigation Benchmark</p>
+          <p class="summary">A three-level benchmark for lifelong navigation (find, remember, adapt) and a closed-loop agentic navigator, extended to a G1 humanoid that picks and places.</p>
+          <ul class="tags mono"><li>Benchmark</li><li>Agentic VLM</li><li>Unitree G1</li></ul>
+          <div class="card-actions">
+            <button class="link-btn" type="button" data-lightbox="assets/video/melon_g1_grasp_demo.mp4" data-poster="assets/img/melon_g1_grasp_demo_poster.jpg">Watch G1 pick &amp; place</button>
+            <span class="more mono">details →</span>
+          </div>
+        </div>
+      </article>
+    <article class="card project reveal" data-route="supermimic-basketball" tabindex="0" role="link" aria-label="SuperMimic Basketball: open details">
+        <div class="card-media contain">
+          <video muted loop playsinline preload="none" poster="assets/img/supermimic_poster.jpg" data-src="assets/video/supermimic_loop.mp4"></video>
+          <span class="media-badge mono">▶ hover to play</span>
+        </div>
+        <div class="card-body">
+          <div class="badges"><span class="badge venue">Reproduction</span><span class="badge status">Humanoid control</span></div>
+          <h3>SuperMimic Basketball</h3>
+          <p class="summary">A reproduction of SuperMimic on a Unitree G1, applied to basketball motions: dribbles, crossovers, jump shots and layups.</p>
+          <ul class="tags mono"><li>Whole-body control</li><li>Motion imitation</li><li>Unitree G1</li></ul>
+          <div class="card-actions">
+            <button class="link-btn" type="button" data-lightbox="assets/video/supermimic_demo.mp4" data-poster="assets/img/supermimic_poster.jpg">Watch all skills</button>
+            <span class="more mono">details →</span>
+          </div>
+        </div>
+      </article>
+    
+    </section>
 
-            <tr>
-              <td class="thumb-cell">
-                <a href="https://cn.a4x.io/" target="_blank" rel="noopener">
-                  <img class="research-figure company-logo" alt="A4X logo" src="images/a4x-logo.png">
-                </a>
-              </td>
-              <td class="detail-cell">
-                <span class="papertitle">Software Testing Intern</span>
-                <br>
-                <a href="https://cn.a4x.io/" target="_blank" rel="noopener">Shenzhen Jijia Innovation Technology Co., Ltd.</a>; Advisor: Guangzhen Lin, Aug. 2025 - Nov. 2025
-                <p>
-                  Participated in embedded software testing for IoT and smart camera products, including functional regression testing, system-level testing
-                  at finished product manufacturers, and board-level testing at PCBA manufacturers.
-                </p>
-                <p>
-                  Designed and executed test cases, reported bugs, collaborated with developers to improve product stability, and assisted in automating
-                  regression testing scripts to improve efficiency and coverage.
-                </p>
-              </td>
-            </tr>
-          </tbody></table>
+    <!-- ============ EXPERIENCE ============ -->
+    <section id="education" class="section">
+      <div class="section-head reveal">
+        <span class="section-index mono">03</span>
+        <h2>Education</h2>
+      </div>
+      <ol class="timeline">
+        <li class="reveal">
+          <span class="when mono">2026 —</span>
+          <div class="tl-card">
+            <img class="logo wide" src="assets/img/logos/nus-logo.png" alt="NUS logo">
+            <div>
+              <h3><a href="https://cde.nus.edu.sg/" target="_blank" rel="noopener">National University of Singapore</a></h3>
+              <p class="meta">MSc in Robotics</p>
+              <p>Embodied AI and vision-language navigation research, with real-robot deployment on Unitree Go2 and G1.</p>
+            </div>
+          </div>
+        </li>
+        <li class="reveal">
+          <span class="when mono">2022 — 2026</span>
+          <div class="tl-card">
+            <img class="logo" src="assets/img/logos/hitsz-logo.png" alt="HIT Shenzhen logo">
+            <div>
+              <h3><a href="https://www.hitsz.edu.cn/" target="_blank" rel="noopener">Harbin Institute of Technology, Shenzhen</a></h3>
+              <p class="meta">B.Eng. in Automation · GPA 3.703 / 4.0 · rank 36 / 264</p>
+            </div>
+          </div>
+        </li>
+      </ol>
+    </section>
 
-          <table class="section-table"><tbody>
-            <tr>
-              <td class="section-cell">
-                <h2 id="honors">Honors &amp; Awards</h2>
-                <ul>
-                  <li>Second Prize, South China Division of the 19th National University Students Intelligent Car Race, 2024.</li>
-                  <li>Third Prize, Provincial Division of the China Undergraduate Mathematical Contest in Modeling (CUMCM), 2024.</li>
-                  <li>University Second Prize for First-Year Annual Project, 2022.</li>
-                </ul>
-              </td>
-            </tr>
-          </tbody></table>
+    <!-- ============ SKILLS ============ -->
+    <section id="skills" class="section">
+      <div class="section-head reveal">
+        <span class="section-index mono">04</span>
+        <h2>Skills</h2>
+      </div>
+      <div class="skill-rows">
+        <div class="skill-row reveal"><h3 class="mono">Real robots</h3><ul class="kw">
+          <li>Multi-embodiment real-robot deployment</li><li>Quadrupeds &amp; humanoids</li><li>LiDAR SLAM &amp; RGB-D perception</li><li>ROS 2 autonomy stack</li><li>Sim-to-real</li></ul></div>
+        <div class="skill-row reveal"><h3 class="mono">Embodied AI</h3><ul class="kw">
+          <li>Vision-language navigation</li><li>Lifelong scene memory</li><li>Open-vocabulary perception</li><li>Whole-body control</li><li>Benchmark design</li></ul></div>
+        <div class="skill-row reveal"><h3 class="mono">Agentic AI</h3><ul class="kw">
+          <li>Closed-loop VLM agents</li><li>Active perception &amp; verification</li><li>Model post-training</li><li>AI-assisted engineering</li></ul></div>
+        <div class="skill-row reveal"><h3 class="mono">Tools</h3><ul class="kw">
+          <li>Python · C/C++</li><li>PyTorch</li><li>Isaac Sim / Lab · Habitat · MuJoCo</li><li>Linux · Docker · Git</li></ul></div>
+      </div>
+    </section>
+  </main>
 
-          <table class="section-table"><tbody>
-            <tr>
-              <td class="section-cell">
-                <h2 id="skills">Skills</h2>
-                <p>
-                  <strong>Programming:</strong> Python, C/C++, MATLAB.
-                </p>
-                <p>
-                  <strong>Robotics &amp; Embedded Systems:</strong> ROS, STM32/STC32, Arduino, PID control, motion control, sensor integration.
-                </p>
-                <p>
-                  <strong>AI &amp; Computer Vision:</strong> PyTorch, OpenCV, YOLO, deep learning models, attention mechanisms, RAG.
-                </p>
-                <p>
-                  <strong>Tools &amp; Platforms:</strong> Ubuntu/Linux, Git, OpenBot, SolidWorks.
-                </p>
-              </td>
-            </tr>
-          </tbody></table>
+  <footer class="footer">
+    <p class="mono">$ echo "Thanks for stopping by." · <a href="mailto:h98798149@gmail.com">h98798149@gmail.com</a> · <a href="https://github.com/KentLiu-robo/" target="_blank" rel="noopener">github</a></p>
+    <p class="dim small">© 2026 Taowen Liu · hand-written HTML/CSS/JS</p>
+  </footer>
 
-          <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
-            <tr>
-              <td style="padding:16px">
-                <p style="text-align:right;font-size:small;">
-                  Website template adapted from <a href="https://jonbarron.info/">Jon Barron's academic homepage</a>.
-                </p>
-              </td>
-            </tr>
-          </tbody></table>
-        </td>
-      </tr>
-    </tbody></table>
-  </body>
+  <!-- ============ DETAIL PAGES (opened via #/route) ============ -->
+  <div class="detail-layer" hidden>
+    <div class="detail-backdrop" data-close></div>
+    <div class="detail-shell" role="dialog" aria-modal="true" aria-labelledby="detail-title">
+      <div class="detail-bar">
+        <button class="back mono" type="button" data-close>← back</button>
+        <span class="crumb mono"></span>
+        <button class="close" type="button" data-close aria-label="Close">✕</button>
+      </div>
+      <div class="detail-content"></div>
+    </div>
+  </div>
+
+  <template id="tpl-anchorpoint">
+    <article class="detail">
+      <p class="crumb-src" hidden>publications / anchorpoint</p>
+      <div class="badges"><span class="badge venue">CVPR 2027</span><span class="badge status">Under review</span></div>
+      <h1 id="detail-title">AnchorPoint</h1>
+      <p class="lead">Approach, Verify, and Commit for Zero-Shot Goal Navigation</p>
+      <div class="video-frame"><video controls playsinline preload="metadata" poster="assets/img/anchorpoint_demo_poster.jpg" src="assets/video/anchorpoint_demo.mp4"></video></div>
+
+      <h2>Abstract</h2>
+      <p>Zero-shot goal navigators often stop at the wrong object because they accept the first candidate that looks plausible. AnchorPoint turns stopping into an explicit decision: the agent <b>approaches</b> a candidate to get a clear view, <b>verifies</b> it with a vision-language model, and <b>commits</b> only when the evidence agrees. A single decision loop serves object, image and free-form text goals, and carries over from HM3D simulation to a real Unitree Go2 quadruped.</p>
+
+      <div class="steps">
+        <div class="step"><span class="mono">01</span><h3>Approach</h3><p>Directed acquisition: move to a vantage point where the candidate is clearly visible, rather than judging it from far away.</p></div>
+        <div class="step"><span class="mono">02</span><h3>Verify</h3><p>Semantic verification with a VLM, plus two-view agreement for image goals, rejects look-alikes before the agent stops.</p></div>
+        <div class="step"><span class="mono">03</span><h3>Commit</h3><p>Stop only on confirmed evidence; otherwise keep exploring, including category-guided floor transitions.</p></div>
+      </div>
+
+      <h2>Real robot</h2>
+      <p>Deployed on a <b>Unitree Go2</b> with a Livox Mid-360 LiDAR and a RealSense D435i, in an office the model had never seen, for all three goal types and for goal categories that are not in the benchmarks. The robot streams its sensor data over Wi-Fi to a workstation. The workstation runs localization, the AnchorPoint planner and the perception models, and a cloud VLM parses the goal and does semantic verification.</p>
+      <ul class="tags mono"><li>Unitree Go2</li><li>Livox Mid-360</li><li>RealSense D435i</li><li>ROS 2</li><li>Cloud VLM</li></ul>
+
+      <h2>My role</h2>
+      <p>First author. My work covered two parts:</p>
+      <ul class="checks">
+        <li><b>Real-robot deployment</b>: built the Unitree Go2 system (sensing, localization, workstation and cloud-VLM loop), ran the real-world trials for all three goal types and produced the sim-to-real demo</li>
+        <li><b>Algorithm optimization</b>: improved the approach–verify–commit decision loop so that it stops reliably on the right object</li>
+      </ul>
+    </article>
+  </template>
+
+  <template id="tpl-cgfm-nav">
+    <article class="detail">
+      <p class="crumb-src" hidden>publications / cgfm-nav</p>
+      <div class="badges"><span class="badge venue">RSS 2027</span><span class="badge status">Under review</span></div>
+      <h1 id="detail-title">CGFM-Nav</h1>
+      <p class="lead">Cognitive Graph-Field Memory for Semantic-Guided Lifelong Multimodal Embodied Navigation</p>
+
+      <div class="tabs" data-tabs>
+        <div class="tab-list" role="tablist">
+          <button role="tab" aria-selected="true" class="chip active" data-tab="g1">Unitree G1 · humanoid</button>
+          <button role="tab" aria-selected="false" class="chip" data-tab="go2">Unitree Go2 · quadruped</button>
+        </div>
+        <div class="tab-panel" data-panel="g1"><div class="video-frame"><video controls playsinline preload="metadata" poster="assets/img/cgfm_g1_demo_poster.jpg" src="assets/video/cgfm_g1_demo.mp4"></video></div></div>
+        <div class="tab-panel" data-panel="go2" hidden><div class="video-frame"><video controls playsinline preload="none" poster="assets/img/cgfm_go2_demo_poster.jpg" src="assets/video/cgfm_go2_demo.mp4"></video></div></div>
+      </div>
+
+      <h2>Abstract</h2>
+      <p>Lifelong navigation asks a robot to find a sequence of multimodal goals in a space it is still exploring. CGFM-Nav keeps a <b>cognitive graph-field memory</b>: an online 3D scene graph of open-vocabulary objects, coupled with a semantic field that spreads target relevance over explored space to guide where to search next. A vision-language model confirms each target on the graph, and objects seen earlier are recalled from memory instead of searched for again. The same system runs on a Unitree G1 humanoid and a Go2 quadruped.</p>
+      <p>For example, given the queue <span class="mono">"whiteboard, trash can, couch, …"</span>, the robot searches for each target in turn; when a target was already passed on the way, it walks straight back to it.</p>
+
+      <div class="pipeline" aria-label="Pipeline">
+        <div class="node"><b>Perceive</b><span>YOLO-World boxes → depth point clouds → CLIP ViT-H-14 features</span></div>
+        <div class="arrow">→</div>
+        <div class="node"><b>Scene graph</b><span>online 3D nodes, merged by overlap and CLIP similarity</span></div>
+        <div class="arrow">→</div>
+        <div class="node"><b>Semantic field</b><span>target similarity diffused over free space to score frontiers</span></div>
+        <div class="arrow">→</div>
+        <div class="node"><b>VLM gatekeeper</b><span>Qwen2.5-VL picks a node id (never coordinates) and checks a crop</span></div>
+        <div class="arrow">→</div>
+        <div class="node"><b>Recall</b><span>a target seen earlier is sent straight to the base navigation stack</span></div>
+      </div>
+
+      <h2>Built for real hardware</h2>
+      <ul class="checks">
+        <li>Fully autonomous runs on a humanoid (G1) and a quadruped (Go2)</li>
+        <li>Livox Mid-360 + RealSense sensing, Jetson onboard, ROS 2 workstation stack</li>
+        <li>Safety layer: SLAM health checks, pose-jump and stall detection, safe stop</li>
+        <li>Replay tools: first-person panels, VLM dialogue and maps synced with third-person video</li>
+      </ul>
+
+      <h2>My role</h2>
+      <p>First author. My work covered three parts:</p>
+      <ul class="checks">
+        <li><b>Post-training</b> of the models used in the navigation loop</li>
+        <li><b>Agentic framework</b>: built the closed loop that connects the scene graph, the semantic field and the VLM gatekeeper with memory recall</li>
+        <li><b>Cross-embodiment real-robot deployment</b>: the same system running on a Unitree G1 humanoid and a Go2 quadruped</li>
+      </ul>
+    </article>
+  </template>
+
+  <template id="tpl-melon-bench">
+    <article class="detail">
+      <p class="crumb-src" hidden>projects / melon-bench</p>
+      <div class="badges"><span class="badge venue">Benchmark + Agent</span><span class="badge status">2026</span></div>
+      <h1 id="detail-title">MELON-Bench</h1>
+      <p class="lead">A training and evaluation platform for multimodal, lifelong goal-oriented navigation, and Melon-Agent, a closed-loop agentic navigator</p>
+      <div class="video-frame"><video controls playsinline preload="metadata" poster="assets/img/melon_g1_grasp_demo_poster.jpg" src="assets/video/melon_g1_grasp_demo.mp4"></video></div>
+      <p class="caption">RecoNav + GR00T N1.6 on a Unitree G1 in a MELON scene: language-guided search, then pick and place.</p>
+
+      <h2>What it is</h2>
+      <p>Existing navigation benchmarks use reconstructed scans with visual artifacts, give one goal per episode, and never move objects. MELON-Bench addresses each of these with one level on the same set of photorealistic homes. Agents first <b>find</b> a specific object, then <b>remember</b> objects across a long sequence of image and language goals, and finally <b>adapt</b> when a target is moved without notice.</p>
+
+      <h2>Overall framework</h2>
+      <div class="framework" role="img" aria-label="MELON framework: benchmark levels feed a unified interface, Melon-Agent runs a perceive-remember-reason-act-verify loop, and the platform extends to data, fine-tuning, whole-body control and sim-to-real">
+        <div class="fw-layer">
+          <span class="fw-label mono">MELON-Bench</span>
+          <div class="fw-row">
+            <div class="fw-box"><b>L1 · Find</b><span>open-vocabulary, instance-level object goals</span></div>
+            <div class="fw-box"><b>L2 · Remember</b><span>multi-goal lifelong episodes, image + language goals</span></div>
+            <div class="fw-box"><b>L3 · Adapt</b><span>targets relocated without notice</span></div>
+          </div>
+          <p class="fw-foot mono">photorealistic homes · NVIDIA Isaac Sim</p>
+        </div>
+        <div class="fw-arrow mono">↓ unified agent interface &amp; evaluator ↓</div>
+        <div class="fw-layer mine">
+          <span class="fw-label mono">Melon-Agent</span>
+          <div class="fw-row loop">
+            <div class="fw-box"><b>Perceive</b><span>RGB-D, object detection</span></div><i>→</i>
+            <div class="fw-box"><b>Remember</b><span>scene memory across goals</span></div><i>→</i>
+            <div class="fw-box"><b>Reason</b><span>VLM picks where to look</span></div><i>→</i>
+            <div class="fw-box"><b>Act</b><span>explore or approach</span></div><i>→</i>
+            <div class="fw-box"><b>Verify</b><span>this exact object?</span></div>
+          </div>
+          <p class="fw-foot mono">↺ active perception: unsure → move closer · ↺ memory revision: every check updates memory</p>
+        </div>
+        <div class="fw-arrow mono">↓ same scenes, same interface ↓</div>
+        <div class="fw-layer">
+          <span class="fw-label mono">Platform extensions</span>
+          <div class="fw-row">
+            <div class="fw-box"><b>Data collection</b><span>navigation + manipulation</span></div>
+            <div class="fw-box"><b>Policy fine-tuning</b><span>navigation foundation models</span></div>
+            <div class="fw-box mine"><b>Whole-body control</b><span>GR00T N1.6 on Unitree G1</span></div>
+            <div class="fw-box"><b>Sim-to-real</b><span>transfer to real robots</span></div>
+          </div>
+        </div>
+        <p class="fw-legend"><span class="sw"></span> parts I worked on</p>
+      </div>
+
+      <h2>My role</h2>
+      <ul class="checks">
+        <li><b>Melon-Agent</b>: built the closed-loop agentic navigator (perception, scene memory, VLM reasoning, active verification)</li>
+        <li><b>Evaluation</b>: ran the agent and the baselines across the benchmark levels</li>
+        <li><b>Humanoid extension</b>: connected navigation with GR00T N1.6 whole-body control on a Unitree G1 for search, pick and place</li>
+      </ul>
+    </article>
+  </template>
+
+  <template id="tpl-supermimic-basketball">
+    <article class="detail">
+      <p class="crumb-src" hidden>projects / supermimic-basketball</p>
+      <div class="badges"><span class="badge venue">Reproduction</span><span class="badge status">Humanoid control</span></div>
+      <h1 id="detail-title">SuperMimic Basketball</h1>
+      <p class="lead">A reproduction of SuperMimic on a Unitree G1 humanoid, applied to basketball motions</p>
+      <div class="video-frame wide"><video controls loop playsinline preload="metadata" poster="assets/img/supermimic_poster.jpg" src="assets/video/supermimic_demo.mp4"></video></div>
+      <p class="caption">One policy, eight skills, in simulation: behind-the-back and between-the-legs dribbles, a crossover turn, three jump shots and a layup.</p>
+
+      <h2>What it is</h2>
+      <p>This project reproduces <a href="https://supermimic.github.io/" target="_blank" rel="noopener">SuperMimic</a>, a humanoid whole-body control method that learns through a differentiable world model of the robot's own dynamics. I reproduced its training on a Unitree G1 and applied it to basketball motion capture, so that a single policy tracks a set of dribbling and shooting motions in simulation.</p>
+
+      <h2>Pipeline</h2>
+      <div class="pipeline">
+        <div class="node"><b>Human mocap</b><span>basketball motions with ball trajectories</span></div><div class="arrow">→</div>
+        <div class="node"><b>Retargeting</b><span>human body → G1 joints, ball rescaled to the robot</span></div><div class="arrow">→</div>
+        <div class="node"><b>World-model training</b><span>SuperMimic whole-body tracking, multi-skill policy</span></div>
+      </div>
+
+      <h2>My role</h2>
+      <p>Reproduction: training and evaluating SuperMimic on a Unitree G1, and preparing the basketball motions it learns from.</p>
+    </article>
+  </template>
+
+  <!-- ============ LIGHTBOX & PALETTE ============ -->
+  <div class="lightbox" hidden>
+    <div class="lightbox-backdrop" data-close-lb></div>
+    <div class="lightbox-inner">
+      <button class="close" type="button" data-close-lb aria-label="Close video">✕</button>
+      <video controls playsinline></video>
+    </div>
+  </div>
+
+  <div class="palette" hidden>
+    <div class="palette-backdrop" data-close-palette></div>
+    <div class="palette-box" role="dialog" aria-label="Quick navigation">
+      <input class="mono" type="text" placeholder="Type to jump… (anchorpoint, skills, email)" aria-label="Search">
+      <ul></ul>
+    </div>
+  </div>
+
+  <script src="js/main.js" defer></script>
+</body>
 </html>
