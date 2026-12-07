@@ -329,8 +329,8 @@
 
   /* ---------- 12. quick-jump palette ( / or Ctrl+K ) ---------- */
   const items = [
-    ["AnchorPoint · CVPR 2027", "#/anchorpoint", "paper"],
     ["CGFM-Nav · RSS 2027", "#/cgfm-nav", "paper"],
+    ["AnchorPoint · CVPR 2027", "#/anchorpoint", "paper"],
     ["MELON-Bench & Melon-Agent", "#/melon-bench", "project"],
     ["SuperMimic Basketball", "#/supermimic-basketball", "project"],
     ["Publications", "#publications", "section"],

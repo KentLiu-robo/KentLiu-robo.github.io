@@ -5,9 +5,9 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Taowen Liu</title>
   <meta name="author" content="Taowen Liu">
-  <meta name="description" content="Taowen Liu — MSc Robotics student at NUS working on embodied AI, vision-language navigation and real-robot deployment on quadrupeds and humanoids.">
+  <meta name="description" content="Taowen Liu — MSc Robotics student at NUS working on vision-language navigation, loco-manipulation and real-robot deployment on quadrupeds and humanoids.">
   <meta name="theme-color" content="#0a0d12">
-  <meta property="og:title" content="Taowen Liu · Embodied AI & Robot Navigation">
+  <meta property="og:title" content="Taowen Liu · Vision-Language Navigation & Loco-Manipulation">
   <meta property="og:description" content="Zero-shot goal navigation, life-long object search and agentic VLM systems on real robots.">
   <meta property="og:image" content="assets/img/anchorpoint_demo_poster.jpg">
   <link rel="icon" href="assets/img/favicon/favicon.ico">
@@ -46,9 +46,9 @@
           <p class="bio">
             I'm an MSc Robotics student at the <a href="https://cde.nus.edu.sg/" target="_blank" rel="noopener">National University of Singapore</a>
             (B.Eng. Automation, <a href="https://www.hitsz.edu.cn/" target="_blank" rel="noopener">HIT Shenzhen</a>).
-            My research is in <strong>embodied AI</strong> and <strong>vision-language navigation</strong>: zero-shot goal navigation,
-            life-long scene memory and VLM agents that verify what they see. I take these systems from simulation to
-            <strong>Unitree Go2</strong> quadrupeds and <strong>G1</strong> humanoids.
+            My research focuses on <strong>vision-language navigation</strong> and <strong>loco-manipulation</strong>:
+            robots that find goals described in language or images, remember what they have seen, and then walk up to objects
+            and act on them. I take these systems from simulation to <strong>Unitree Go2</strong> quadrupeds and <strong>G1</strong> humanoids.
           </p>
           <div class="hero-links">
             <a class="btn primary" href="mailto:h98798149@gmail.com">Email</a>
@@ -82,29 +82,6 @@
         <p class="section-note">Hover a card to preview the demo. Click it for the full story.</p>
       </div>
 
-      <article class="card pub reveal" data-route="anchorpoint" tabindex="0" role="link" aria-label="AnchorPoint: open details">
-        <div class="card-media">
-          <video muted loop playsinline preload="none" poster="assets/img/anchorpoint_demo_poster.jpg" data-src="assets/video/anchorpoint_demo_loop.mp4"></video>
-          <span class="media-badge mono">▶ hover to play</span>
-        </div>
-        <div class="card-body">
-          <div class="badges">
-            <span class="badge venue">CVPR 2027</span>
-            <span class="badge status">Under review</span>
-            
-          </div>
-          <h3>AnchorPoint: Approach, Verify, and Commit for Zero-Shot Goal Navigation</h3>
-          <p class="authors"><b>Taowen Liu</b> (first author) · full author list withheld during review</p>
-          <p class="summary">Approach a candidate, verify it with a VLM, commit only when sure. One zero-shot loop for object, image and text goals, from simulation to a real Go2.</p>
-          <ul class="tags mono"><li>Zero-shot VLN</li><li>Unitree Go2</li></ul>
-          <div class="card-actions">
-            <button class="link-btn" type="button" data-lightbox="assets/video/anchorpoint_demo.mp4" data-poster="assets/img/anchorpoint_demo_poster.jpg">Watch demo</button>
-            <span class="link-btn ghost">Paper · coming soon</span>
-            <span class="more mono">details →</span>
-          </div>
-        </div>
-      </article>
-
       <article class="card pub reveal" data-route="cgfm-nav" tabindex="0" role="link" aria-label="CGFM-Nav: open details">
         <div class="card-media">
           <video muted loop playsinline preload="none" poster="assets/img/cgfm_g1_demo_poster.jpg" data-src="assets/video/cgfm_g1_demo_loop.mp4"></video>
@@ -123,6 +100,29 @@
           <div class="card-actions">
             <button class="link-btn" type="button" data-lightbox="assets/video/cgfm_g1_demo.mp4" data-poster="assets/img/cgfm_g1_demo_poster.jpg">Watch G1 demo</button>
             <button class="link-btn" type="button" data-lightbox="assets/video/cgfm_go2_demo.mp4" data-poster="assets/img/cgfm_go2_demo_poster.jpg">Watch Go2 demo</button>
+            <span class="more mono">details →</span>
+          </div>
+        </div>
+      </article>
+
+      <article class="card pub reveal" data-route="anchorpoint" tabindex="0" role="link" aria-label="AnchorPoint: open details">
+        <div class="card-media">
+          <video muted loop playsinline preload="none" poster="assets/img/anchorpoint_demo_poster.jpg" data-src="assets/video/anchorpoint_demo_loop.mp4"></video>
+          <span class="media-badge mono">▶ hover to play</span>
+        </div>
+        <div class="card-body">
+          <div class="badges">
+            <span class="badge venue">CVPR 2027</span>
+            <span class="badge status">Under review</span>
+            
+          </div>
+          <h3>AnchorPoint: Approach, Verify, and Commit for Zero-Shot Goal Navigation</h3>
+          <p class="authors"><b>Taowen Liu</b> (second author) · full author list withheld during review</p>
+          <p class="summary">Approach a candidate, verify it with a VLM, commit only when sure. One zero-shot loop for object, image and text goals, from simulation to a real Go2.</p>
+          <ul class="tags mono"><li>Zero-shot VLN</li><li>Unitree Go2</li></ul>
+          <div class="card-actions">
+            <button class="link-btn" type="button" data-lightbox="assets/video/anchorpoint_demo.mp4" data-poster="assets/img/anchorpoint_demo_poster.jpg">Watch demo</button>
+            <span class="link-btn ghost">Paper · coming soon</span>
             <span class="more mono">details →</span>
           </div>
         </div>
@@ -187,7 +187,7 @@
             <div>
               <h3><a href="https://cde.nus.edu.sg/" target="_blank" rel="noopener">National University of Singapore</a></h3>
               <p class="meta">MSc in Robotics</p>
-              <p>Embodied AI and vision-language navigation research, with real-robot deployment on Unitree Go2 and G1.</p>
+              <p>Research in vision-language navigation and loco-manipulation, with real-robot deployment on Unitree Go2 and G1.</p>
             </div>
           </div>
         </li>
@@ -213,8 +213,8 @@
       <div class="skill-rows">
         <div class="skill-row reveal"><h3 class="mono">Real robots</h3><ul class="kw">
           <li>Multi-embodiment real-robot deployment</li><li>Quadrupeds &amp; humanoids</li><li>LiDAR SLAM &amp; RGB-D perception</li><li>ROS 2 autonomy stack</li><li>Sim-to-real</li></ul></div>
-        <div class="skill-row reveal"><h3 class="mono">Embodied AI</h3><ul class="kw">
-          <li>Vision-language navigation</li><li>Lifelong scene memory</li><li>Open-vocabulary perception</li><li>Whole-body control</li><li>Benchmark design</li></ul></div>
+        <div class="skill-row reveal"><h3 class="mono">Research</h3><ul class="kw">
+          <li>Vision-language navigation</li><li>Loco-manipulation</li><li>Lifelong scene memory</li><li>Whole-body control</li><li>Open-vocabulary perception</li></ul></div>
         <div class="skill-row reveal"><h3 class="mono">Agentic AI</h3><ul class="kw">
           <li>Closed-loop VLM agents</li><li>Active perception &amp; verification</li><li>Model post-training</li><li>AI-assisted engineering</li></ul></div>
         <div class="skill-row reveal"><h3 class="mono">Tools</h3><ul class="kw">
@@ -263,7 +263,7 @@
       <ul class="tags mono"><li>Unitree Go2</li><li>Livox Mid-360</li><li>RealSense D435i</li><li>ROS 2</li><li>Cloud VLM</li></ul>
 
       <h2>My role</h2>
-      <p>First author. My work covered two parts:</p>
+      <p>Second author. My work covered two parts:</p>
       <ul class="checks">
         <li><b>Real-robot deployment</b>: built the Unitree Go2 system (sensing, localization, workstation and cloud-VLM loop), ran the real-world trials for all three goal types and produced the sim-to-real demo</li>
         <li><b>Algorithm optimization</b>: improved the approach–verify–commit decision loop so that it stops reliably on the right object</li>
