@@ -339,6 +339,7 @@
     ["Skills", "#skills", "section"],
     ["Email me", "mailto:h98798149@gmail.com", "contact"],
     ["GitHub", "https://github.com/KentLiu-robo/", "contact"],
+    ["CV (PDF)", "assets/cv/Taowen_Liu_CV.pdf", "contact"],
   ];
   const pal = $(".palette"), pin = $(".palette input"), plist = $(".palette ul");
   let sel = 0, shown = [];

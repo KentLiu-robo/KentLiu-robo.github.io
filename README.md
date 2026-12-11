@@ -9,6 +9,7 @@ js/main.js          scan background, hover video previews, detail router, lightb
 assets/video/       *_demo.mp4 full demos (720p) and *_loop.mp4 hover previews
 assets/img/         posters, figures, logos, profile photo, favicon
 assets/slides/      MELON-Bench slides as JPG
+assets/cv/          Taowen_Liu_CV.pdf (built from the LaTeX resume)
 ```
 
 Preview locally: `python3 -m http.server` and open http://localhost:8000.
