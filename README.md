@@ -3,12 +3,11 @@
 Source of https://kentliu-robo.github.io/. Plain HTML/CSS/JS, no build step: push to `main` and GitHub Pages serves it.
 
 ```
-index.html          page + detail pages (<template id="tpl-…">, opened via #/anchorpoint, #/cgfm-nav, #/melon-bench)
+index.html          page + detail pages (<template id="tpl-…">, opened via #/anchorpoint, #/cgfm-nav)
 css/style.css       dark "robot console" theme
 js/main.js          scan background, hover video previews, detail router, lightbox, slides, quick-jump palette (/ or Ctrl+K)
 assets/video/       *_demo.mp4 full demos (720p) and *_loop.mp4 hover previews
 assets/img/         posters, figures, logos, profile photo, favicon
-assets/slides/      MELON-Bench slides as JPG
 assets/cv/          Taowen_Liu_CV.pdf (built from the LaTeX resume)
 ```
 

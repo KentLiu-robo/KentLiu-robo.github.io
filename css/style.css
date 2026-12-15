@@ -382,7 +382,7 @@ h2 { font-size: clamp(28px, 4vw, 40px); letter-spacing: -.02em; margin: 0; font-
   .reveal { opacity: 1; transform: none; }
 }
 
-/* ---------- framework diagram (MELON) ---------- */
+/* ---------- framework diagram ---------- */
 .framework { background: var(--surface); border: 1px solid var(--line); border-radius: 16px; padding: 22px; display: grid; gap: 10px; }
 .fw-layer { position: relative; border: 1px dashed var(--line-2); border-radius: 12px; padding: 26px 14px 12px; }
 .fw-layer.mine { border: 1px solid rgba(94,234,212,.45); background: rgba(94,234,212,.04); }
